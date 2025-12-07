@@ -30,9 +30,12 @@ export default async function Page(props: Props) {
                 className={styles.image}
               />
               <dl>
-                <dt className={styles.name}>{member.name}</dt>
                 <dd className={styles.position}>{member.position}</dd>
+                <dt className={styles.name}>{member.name}</dt>
+                <dt className={styles.eng_name}>{member.eng_name}</dt>
                 <dd className={styles.profile}>{member.profile}</dd>
+                <dt className={styles.about_title}>{member.about_title}</dt>
+                <dd className={styles.about}>{member.about}</dd>
               </dl>
             </li>
           ))}

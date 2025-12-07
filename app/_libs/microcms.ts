@@ -25,8 +25,11 @@ export type News = {
 // メンバーの型定義
 export type Member = {
   name: string;
+  eng_name: string;
   position: string;
   profile: string;
+  about: string;
+  about_title: string;
   image?: MicroCMSImage;
 };
 
